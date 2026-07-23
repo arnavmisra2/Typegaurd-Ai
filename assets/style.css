@@ -1,0 +1,495 @@
+/* =========================================================
+   TYPEGUARD AI - Cyber Security Theme
+========================================================= */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html,
+body,
+[data-testid="stAppViewContainer"]{
+
+    background:#050505;
+    color:white;
+
+}
+
+/* ===========================
+   STREAMLIT
+=========================== */
+
+[data-testid="stHeader"]{
+    background:transparent;
+}
+
+[data-testid="stToolbar"]{
+    right:1rem;
+}
+
+[data-testid="stSidebar"]{
+
+    background:rgba(0,0,0,.65);
+
+    backdrop-filter:blur(25px);
+
+    border-right:1px solid rgba(255,255,255,.08);
+
+}
+
+/* Hide Streamlit Footer */
+
+footer{
+    visibility:hidden;
+}
+
+#MainMenu{
+    visibility:hidden;
+}
+
+/* ===========================
+BACKGROUND
+=========================== */
+
+.main{
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    background-attachment:fixed;
+
+}
+
+/* Dark Overlay */
+
+.overlay{
+
+    position:fixed;
+
+    left:0;
+    right:0;
+    top:0;
+    bottom:0;
+
+    background:rgba(0,0,0,.55);
+
+    z-index:-1;
+
+}
+
+/* ===========================
+TITLE
+=========================== */
+
+.title{
+
+    text-align:center;
+
+    font-size:48px;
+
+    font-weight:800;
+
+    color:#ffffff;
+
+    letter-spacing:3px;
+
+    margin-top:30px;
+
+    text-shadow:
+
+        0 0 12px red,
+
+        0 0 35px red;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#bbbbbb;
+
+    margin-bottom:35px;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+GLASS CARD
+=========================== */
+
+.glass{
+
+    width:520px;
+
+    margin:auto;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(30px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+
+    0 0 30px rgba(255,0,0,.20);
+
+}
+
+/* ===========================
+INPUT LABEL
+=========================== */
+
+.label{
+
+    color:white;
+
+    font-weight:600;
+
+    margin-top:18px;
+
+    margin-bottom:8px;
+
+}
+
+/* ===========================
+STREAMLIT INPUT
+=========================== */
+
+.stTextInput input{
+
+    background:rgba(255,255,255,.08)!important;
+
+    color:white!important;
+
+    border:1px solid rgba(255,255,255,.15)!important;
+
+    border-radius:12px!important;
+
+    padding:12px!important;
+
+}
+
+.stTextArea textarea{
+
+    background:rgba(255,255,255,.08)!important;
+
+    color:white!important;
+
+    border-radius:12px!important;
+
+}
+
+/* ===========================
+BUTTON
+=========================== */
+
+.stButton>button{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:14px;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    background:linear-gradient(
+        90deg,
+        #b10000,
+        #ff0000
+    );
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 0 18px red;
+
+}
+
+.stButton>button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+
+    0 0 35px red;
+
+}
+
+/* ===========================
+METRIC CARDS
+=========================== */
+
+.metric-card{
+
+    background:rgba(255,255,255,.06);
+
+    padding:20px;
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    text-align:center;
+
+    margin-top:10px;
+
+    transition:.3s;
+
+}
+
+.metric-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 0 25px red;
+
+}
+
+.metric-title{
+
+    color:#bbbbbb;
+
+    font-size:14px;
+
+}
+
+.metric-value{
+
+    font-size:34px;
+
+    color:white;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+STATUS
+=========================== */
+
+.success{
+
+    color:#00ff95;
+
+    font-weight:bold;
+
+}
+
+.failed{
+
+    color:#ff4b4b;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+TABLE
+=========================== */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#9c0000;
+
+}
+
+th{
+
+    padding:14px;
+
+}
+
+td{
+
+    padding:12px;
+
+    background:rgba(255,255,255,.05);
+
+}
+
+/* ===========================
+SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:red;
+
+    border-radius:10px;
+
+}
+
+/* ===========================
+PROGRESS BAR
+=========================== */
+
+.stProgress > div > div > div{
+
+    background:red;
+
+}
+
+/* ===========================
+IMAGE
+=========================== */
+
+img{
+
+    border-radius:20px;
+
+}
+
+/* ===========================
+FOOTER
+=========================== */
+
+.footer{
+
+    text-align:center;
+
+    margin-top:40px;
+
+    color:#999999;
+
+    font-size:14px;
+
+}
+
+/* ===========================
+ANIMATION
+=========================== */
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:0 0 10px red;
+
+    }
+
+    50%{
+
+        box-shadow:0 0 30px red;
+
+    }
+
+    100%{
+
+        box-shadow:0 0 10px red;
+
+    }
+
+}
+
+.glow{
+
+    animation:glow 2s infinite;
+
+}
+
+/* ===========================
+LOGIN CARD
+=========================== */
+
+.login-card{
+
+    padding:35px;
+
+    border-radius:25px;
+
+    background:rgba(0,0,0,.50);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 0 25px rgba(255,0,0,.35);
+
+}
+
+/* ===========================
+SECTION TITLE
+=========================== */
+
+.section-title{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    color:white;
+
+    margin-bottom:15px;
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.glass{
+
+    width:95%;
+
+    padding:20px;
+
+}
+
+.title{
+
+    font-size:34px;
+
+}
+
+.metric-value{
+
+    font-size:26px;
+
+}
+
+}
